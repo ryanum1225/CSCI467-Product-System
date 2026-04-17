@@ -21,61 +21,37 @@ namespace PartSystemApi.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("PartSystemApi.Models.Customer", b =>
+            modelBuilder.Entity("PartSystemApi.Models.Bracket", b =>
                 {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("City")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Contact")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Street")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Customers");
-                });
-
-            modelBuilder.Entity("PartSystemApi.Models.Part", b =>
-                {
-                    b.Property<int>("Number")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Number"));
-
-                    b.Property<string>("Description")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PictureUrl")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<decimal>("Price")
-                        .HasPrecision(8, 2)
-                        .HasColumnType("decimal(8,2)");
-
-                    b.Property<float>("Weight")
+                    b.Property<float>("MinimumWeight")
                         .HasColumnType("real");
 
-                    b.HasKey("Number");
+                    b.Property<decimal>("Fee")
+                        .HasPrecision(8, 4)
+                        .HasColumnType("decimal(8,4)");
 
-                    b.ToTable("Parts");
+                    b.Property<float>("MaximumWeight")
+                        .HasColumnType("real");
+
+                    b.HasKey("MinimumWeight");
+
+                    b.ToTable("Brackets");
+                });
+
+            modelBuilder.Entity("PartSystemApi.Models.Inventory", b =>
+                {
+                    b.Property<int>("PartNumber")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("PartNumber"));
+
+                    b.Property<int>("Quantity")
+                        .HasColumnType("int");
+
+                    b.HasKey("PartNumber");
+
+                    b.ToTable("Inventory");
                 });
 #pragma warning restore 612, 618
         }

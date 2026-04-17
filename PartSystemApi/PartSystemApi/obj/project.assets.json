@@ -6254,11 +6254,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Ryan's Collegesona\\source\\repos\\PartSystemApi\\PartSystemApi\\PartSystemApi.csproj",
+      "projectUniqueName": "C:\\Users\\Ryan's Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\PartSystemApi.csproj",
       "projectName": "PartSystemApi",
-      "projectPath": "C:\\Users\\Ryan's Collegesona\\source\\repos\\PartSystemApi\\PartSystemApi\\PartSystemApi.csproj",
+      "projectPath": "C:\\Users\\Ryan's Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\PartSystemApi.csproj",
       "packagesPath": "C:\\Users\\Ryan's Collegesona\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Ryan's Collegesona\\source\\repos\\PartSystemApi\\PartSystemApi\\obj\\",
+      "outputPath": "C:\\Users\\Ryan's Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -6768,5 +6768,27 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1901",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'NuGet.Packaging' 6.12.1 has a known low severity vulnerability, https://github.com/advisories/GHSA-g4vj-cjjj-v7hg",
+      "libraryId": "NuGet.Packaging",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1901",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'NuGet.Protocol' 6.12.1 has a known low severity vulnerability, https://github.com/advisories/GHSA-g4vj-cjjj-v7hg",
+      "libraryId": "NuGet.Protocol",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

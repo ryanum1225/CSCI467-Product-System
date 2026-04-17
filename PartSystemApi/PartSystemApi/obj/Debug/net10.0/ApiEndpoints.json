@@ -1,5 +1,63 @@
 [
   {
+    "ContainingType": "PartSystemApi.Controllers.BracketsController",
+    "Method": "GetAllBracks",
+    "RelativePath": "api/brackets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.BracketsController",
+    "Method": "AddBrack",
+    "RelativePath": "api/brackets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newBracket",
+        "Type": "PartSystemApi.Models.Bracket",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.BracketsController",
+    "Method": "UpdateBrack",
+    "RelativePath": "api/brackets/{minWeight}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "minWeight",
+        "Type": "System.Single",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.BracketsController",
+    "Method": "DeleteBrack",
+    "RelativePath": "api/brackets/{minWeight}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "minWeight",
+        "Type": "System.Single",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "PartSystemApi.Controllers.CustomersController",
     "Method": "GetAllCustomers",
     "RelativePath": "api/customers",
@@ -20,6 +78,80 @@
       {
         "Name": "id",
         "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.InventoryController",
+    "Method": "GetQuantities",
+    "RelativePath": "api/inventory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.InventoryController",
+    "Method": "PostQuantity",
+    "RelativePath": "api/inventory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "inven",
+        "Type": "PartSystemApi.Models.Inventory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.InventoryController",
+    "Method": "UpdateQuantity",
+    "RelativePath": "api/inventory",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newQuan",
+        "Type": "PartSystemApi.Models.Inventory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.InventoryController",
+    "Method": "GetQuantityByNum",
+    "RelativePath": "api/inventory/{num}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "num",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PartSystemApi.Controllers.InventoryController",
+    "Method": "DeleteQuan",
+    "RelativePath": "api/inventory/{num}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "num",
+        "Type": "System.Int32",
         "IsRequired": true
       }
     ],

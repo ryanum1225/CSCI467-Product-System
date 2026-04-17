@@ -17,7 +17,7 @@ namespace PartSystemApi.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            
+            modelBuilder.Entity<Bracket>().Property(b => b.Fee).HasPrecision(8, 4);
         }
 
         public DbSet<Bracket> Brackets { get; set; }
