@@ -1,0 +1,61 @@
+﻿@model PartSystem.DTOs.PartAndQuantityDto
+
+@{
+    ViewData["Title"] = "Remove Cart Item";
+
+    var totalWeight = Model.Count * Model.Weight;
+    var totalPrice = Model.Count * Model.Price;
+}
+
+<h1>Remove Cart Item</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">
+            Part Image
+        </dt>
+
+        <dd class="col-sm-10">
+            <img src="@Model.PictureUrl" />
+        </dd>
+
+        <dt class="col-sm-2">
+            Part Description
+        </dt>
+
+        <dd class="col-sm-10">
+            @Model.Description
+        </dd>
+
+        <dt class="col-sm-2">
+            Quantity
+        </dt>
+
+        <dd class="col-sm-10">
+            @Model.Count
+        </dd>
+
+        <dt class="col-sm-2">
+            Total Weight
+        </dt>
+
+        <dd class="col-sm-10">
+            @totalWeight
+        </dd>
+
+        <dt class="col-sm-2">
+            Total Price
+        </dt>
+
+        <dd class="col-sm-10">
+            @totalPrice
+        </dd>
+    </dl>
+
+    <form asp-controller="Cart" asp-action="RemoveFromCart">
+        <input type="hidden" id="id" name="id" value="@Model.Number" />
+
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="MyCart">Back to Cart</a>
+    </form>
+</div>

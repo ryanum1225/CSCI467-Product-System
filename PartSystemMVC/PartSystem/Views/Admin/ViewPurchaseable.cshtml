@@ -1,0 +1,43 @@
+﻿@model List<PartSystem.Models.Purchaseable>
+
+@{
+    ViewData["Title"] = "View Parts on Sale";
+}
+
+<h1>Admin Area - View Purchaseable and Thresholds</h1>
+
+<p>
+    <a class="btn btn-primary" asp-action="CreatePurchaseable">Add New Part</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Part Picture</th>
+            <th>Part Description</th>
+            <th>Part Threshold</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td><img src="@item.part.PictureUrl" /></td>
+
+                <td>
+                    <p>@item.part.Description</p>
+                    <p>$@item.part.Price</p>
+                    <p>@item.part.Weight lbs</p>
+                </td>
+
+                <td>@Html.DisplayFor(modelItem => item.Threshold)</td>
+
+                <td>
+                    <a class="btn" asp-action="UpdateThreshold" asp-route-id="@item.PartNum">Edit Threshold</a>
+                    <a class="btn btn-danger" asp-action="DeletePurchaseable" asp-route-id="@item.PartNum">Remove</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

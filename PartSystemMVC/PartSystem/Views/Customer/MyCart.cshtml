@@ -1,0 +1,63 @@
+﻿@model List<PartSystem.DTOs.CartItem>
+
+@{
+    ViewData["Title"] = "Cart";
+
+    decimal totalPrice = 0;
+    float totalWeight = 0;
+}
+
+<h1>Cart</h1>
+
+@if (Model.Count == 1)
+{
+    <p>You have 1 part in your cart</p>
+}
+
+else
+{
+    <p>You have @Model.Count parts in your cart</p>
+}
+
+<table class="table">
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td><img src="@item.part.PictureUrl" /></td>
+
+                <td>
+                    <p>@item.part.Description</p>
+                    <p>$@item.part.Price</p>
+                    <p>@item.part.Weight lbs</p>
+                </td>
+
+                <td>@Html.DisplayFor(modelItem => item.Count)</td>
+
+                <td>
+                    <a class="btn btn-danger" asp-action="RemoveCartItem" asp-route-id="@item.part.Number">Remove</a>
+                </td>
+            </tr>
+
+            totalPrice += item.part.Price * item.Count;
+            totalWeight += item.part.Weight * item.Count;
+        }
+    </tbody>
+</table>
+
+
+@if (Model.Count > 0)
+{
+    <div class="container">
+        <p>Total Cost: $@totalPrice</p>
+        <p>Total Weight: @totalWeight lbs</p>
+    </div>
+
+    <div class="container">
+        <a asp-action="PurchaseParts" class="btn btn-primary">Checkout</a>
+    </div>
+}
+
+<div class="container">
+    <a asp-action="Index" class="btn btn-outline-primary">Return to Parts</a>
+</div>

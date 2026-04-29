@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Admin Area";
+}
+
+<h1>Admin Area</h1>
+
+<div class="text-center">
+    <p>This area is for admin activities.</p>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm">
+            <a class="btn btn-primary" asp-controller="Admin" asp-action="ViewBrackets">View Shipping Brackets</a>
+        </div>
+
+        <div class="col-sm">
+            <a class="btn btn-primary" asp-controller="Admin" asp-action="ViewPurchaseable">View Purchaseable Catalog</a>
+        </div>
+
+        <div class="col-sm">
+            <a class="btn btn-primary" asp-controller="Admin" asp-action="ViewOrders">View All Orders</a>
+        </div>
+    </div>
+</div>

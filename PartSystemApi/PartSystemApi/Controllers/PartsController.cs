@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using MySqlConnector;
@@ -12,6 +13,7 @@ using System.Threading.Tasks;
 
 namespace PartSystemApi.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("api/parts")]
     public class PartsController : ControllerBase
