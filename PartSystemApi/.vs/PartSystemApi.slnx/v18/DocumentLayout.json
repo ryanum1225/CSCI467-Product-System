@@ -3,36 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\controllers\\bracketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\controllers\\bracketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\models\\bracket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\models\\bracket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\data\\partsystemapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\data\\partsystemapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\services\\legacyconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\services\\legacyconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\controllers\\partscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\controllers\\partscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\controllers\\partscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\controllers\\partscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|c:\\users\\ryan\u0027s collegesona\\documents\\github\\csci467-product-system\\partsystemapi\\partsystemapi\\data\\partsystemapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4007483-8D8D-E74B-7EF0-EB16124082BB}|PartSystemApi\\PartSystemApi.csproj|solutionrelative:partsystemapi\\data\\partsystemapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,102 +27,41 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BracketsController.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\BracketsController.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Controllers\\BracketsController.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\BracketsController.cs",
-              "RelativeToolTip": "PartSystemApi\\Controllers\\BracketsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T22:42:42.489Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "PartsController.cs",
               "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\PartsController.cs",
               "RelativeDocumentMoniker": "PartSystemApi\\Controllers\\PartsController.cs",
               "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\PartsController.cs",
               "RelativeToolTip": "PartSystemApi\\Controllers\\PartsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:56:59.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Program.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Program.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Program.cs",
-              "RelativeToolTip": "PartSystemApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:47:52.557Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LegacyConnector.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Services\\LegacyConnector.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Services\\LegacyConnector.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Services\\LegacyConnector.cs",
-              "RelativeToolTip": "PartSystemApi\\Services\\LegacyConnector.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAgwGsAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:47:48.164Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "InventoryController.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\InventoryController.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Controllers\\InventoryController.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Controllers\\InventoryController.cs",
-              "RelativeToolTip": "PartSystemApi\\Controllers\\InventoryController.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAkwGIAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:42:44.849Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PartSystemApiContext.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Data\\PartSystemApiContext.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Data\\PartSystemApiContext.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Data\\PartSystemApiContext.cs",
-              "RelativeToolTip": "PartSystemApi\\Data\\PartSystemApiContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:37:48.552Z",
+              "WhenOpened": "2026-04-19T15:20:00.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Bracket.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Models\\Bracket.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Models\\Bracket.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Models\\Bracket.cs",
-              "RelativeToolTip": "PartSystemApi\\Models\\Bracket.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Program.cs",
+              "RelativeDocumentMoniker": "PartSystemApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Program.cs",
+              "RelativeToolTip": "PartSystemApi\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:36:42.673Z",
+              "WhenOpened": "2026-04-19T15:15:45.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Inventory.cs",
-              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Models\\Inventory.cs",
-              "RelativeDocumentMoniker": "PartSystemApi\\Models\\Inventory.cs",
-              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Models\\Inventory.cs",
-              "RelativeToolTip": "PartSystemApi\\Models\\Inventory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "PartSystemApiContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Data\\PartSystemApiContext.cs",
+              "RelativeDocumentMoniker": "PartSystemApi\\Data\\PartSystemApiContext.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\Documents\\GitHub\\CSCI467-Product-System\\PartSystemApi\\PartSystemApi\\Data\\PartSystemApiContext.cs",
+              "RelativeToolTip": "PartSystemApi\\Data\\PartSystemApiContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T02:36:06.134Z"
+              "WhenOpened": "2026-04-19T15:14:51.145Z",
+              "EditorCaption": ""
             }
           ]
         }

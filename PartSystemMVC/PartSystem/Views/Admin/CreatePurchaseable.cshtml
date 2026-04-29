@@ -1,0 +1,44 @@
+﻿@model PartSystem.DTOs.PurchaseableDto
+
+@{
+    ViewData["Title"] = "Add Purchaseable";
+}
+
+<h1>Admin Area - Add Part to Purchaseable Catalog</h1>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="CreatePurchaseable" autocomplete="off">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="PartNum" class="control-label"></label>
+                <select asp-for="PartNum" class="form-control" asp-items="ViewBag.PartNum"></select>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Threshold" class="control-label"></label>
+                <input asp-for="Threshold" class="form-control" />
+                <span asp-validation-for="Threshold" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Create Purchaseable" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<hr />
+
+<div>
+    <a asp-action="ViewPurchaseable">Back to Purchaseable</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,45 @@
+﻿@model PartSystem.Models.Bracket
+
+@{
+    ViewData["Title"] = "Delete Bracket";
+}
+
+<h1>Admin Area - Delete Bracket</h1>
+
+<h3>Are you sure you want to delete this bracket?</h3>
+
+<hr/>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(Model => Model.MinWeight)
+        </dt>
+
+        <dd class="col-sm-10">
+            @Html.DisplayFor(Model => Model.MinWeight)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(Model => Model.MaxWeight)
+        </dt>
+
+        <dd class="col-sm-10">
+            @Html.DisplayFor(Model => Model.MaxWeight)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(Model => Model.Fee)
+        </dt>
+
+        <dd class="col-sm-10">
+            @Html.DisplayFor(Model => Model.Fee)
+        </dd>
+    </dl>
+
+    <form asp-action="DeleteBracket">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="ViewBrackets">Back to Brackets</a>
+    </form>
+</div>

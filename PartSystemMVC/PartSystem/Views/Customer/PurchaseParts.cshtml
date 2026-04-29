@@ -1,0 +1,44 @@
+﻿@model PartSystem.DTOs.CheckoutDto
+
+@{
+    ViewData["Title"] = "Checkout";
+
+    decimal subtotalPrice = 0;
+    float totalWeight = 0;
+}
+
+<table class="table">
+    <tbody>
+        @foreach(var item in Model.CartItems)
+        {
+            var partTotalCost = item.Count * item.part.Price;
+
+            <tr>
+                <td>@item.part.Description</td>
+
+                <td>@item.Count</td>
+
+                <td>$@partTotalCost</td>
+            </tr>
+
+            subtotalPrice += partTotalCost;
+            totalWeight += item.part.Weight * item.Count;
+        }
+    </tbody>
+</table>
+
+@{
+    var totalPrice = subtotalPrice + Model.ShippingFee;
+}
+
+<div class="container">
+    <p>Subtotal: $@subtotalPrice</p>
+    <p>Shipping Fee: $@Model.ShippingFee</p>
+    <p>Total: $@totalPrice</p>
+</div>
+
+<div class="container">
+
+
+    <a asp-action="Index" class="btn btn-outline-primary">Return to Parts</a>
+</div>

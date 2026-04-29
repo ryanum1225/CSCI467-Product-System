@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Bracket>
+
+@{
+    ViewData["Title"] = "View Brackets";
+}
+
+<h1>Admin Area - Shipping Brackets</h1>
+
+<p>
+    <a class="btn btn-primary" asp-action="CreateBracket">Create New Bracket</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                Minimum Weight
+            </th>
+            <th>Maximum Weight</th>
+            <th>Additional Fee</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>From @Html.DisplayFor(modelItem => item.MinWeight) lbs</td>
+
+                <td>To @Html.DisplayFor(modelItem => item.MaxWeight) lbs</td>
+
+                @if (item.Fee == 0)
+                {
+                    <td>No Fee</td>
+                }
+
+                else
+                {
+                    <td>$@Html.DisplayFor(modelItem => item.Fee)</td>
+                }
+
+                <td>
+                    <a class="btn" asp-action="EditBracket" asp-route-id="@item.Id">Edit</a>
+                    <a class="btn btn-danger" asp-action="DeleteBracket" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+
+        @{
+            var last = Model.LastOrDefault();
+
+            if (last != null)
+            {
+                var maxFee = last.Fee * 2;
+
+                <tr>
+                    <td>Over @Html.DisplayFor(modelItem => last.MaxWeight) lbs</td>
+
+                    <td></td>
+
+                    <td>$@maxFee</td>
+                </tr>
+            }
+        }
+
+    </tbody>
+</table>

@@ -8,5 +8,6 @@ namespace PartSystemApi.Models
         public int PartNumber { get; set; }
         public Part part { get; set; }
         public int Quantity { get; set; }
+        public int Threshold { get; set; }
     }
 }
