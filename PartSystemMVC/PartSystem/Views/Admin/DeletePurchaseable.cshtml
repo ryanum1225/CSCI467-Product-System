@@ -1,0 +1,45 @@
+﻿@model PartSystem.Models.Purchaseable
+
+@{
+    ViewData["Title"] = "Delete Purchaseable";
+}
+
+<h1>Admin Area - Delete Part from Catalog</h1>
+
+<h3>Are you sure you want to remove this part?</h3>
+
+<hr/>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">
+            Part Image
+        </dt>
+
+        <dd class="col-sm-10">
+            <img src="@Model.part.PictureUrl" />
+        </dd>
+
+        <dt class="col-sm-2">
+            Part Description
+        </dt>
+
+        <dd class="col-sm-10">
+            @Model.part.Description
+        </dd>
+
+        <dt class="col-sm-2">
+            Threshold
+        </dt>
+
+        <dd class="col-sm-10">
+            @Html.DisplayFor(itemModel => itemModel.Threshold)
+        </dd>
+
+        <form asp-action="DeletePurchaseable">
+            <input type="hidden" asp-for="PartNum" />
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-action="ViewPurchaseable">Back to Purchaseable Catalog</a>
+        </form>
+    </dl>
+</div>

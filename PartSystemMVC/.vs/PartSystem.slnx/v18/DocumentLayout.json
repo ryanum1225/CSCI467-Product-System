@@ -1,0 +1,472 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\",
+  "Documents": [
+    {
+<<<<<<< HEAD
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\warehouse\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\warehouse\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\models\\partsordered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\models\\partsordered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\admin\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\admin\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+=======
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+<<<<<<< HEAD
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\services\\authpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\services\\authpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\dtos\\purchaseinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\dtos\\purchaseinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\purchaseparts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\purchaseparts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\mycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\mycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\dtos\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\dtos\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\admin\\viewbrackets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\admin\\viewbrackets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\dtos\\creditcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\dtos\\creditcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+<<<<<<< HEAD
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\models\\legacy\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\models\\legacy\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\purchaseparts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\purchaseparts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+=======
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\views\\customer\\removecartitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\views\\customer\\removecartitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|c:\\users\\ryan\u0027s collegesona\\source\\.net projects\\partsystem\\partsystem\\dtos\\partquantitythreshdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAC576B-A29C-01E0-ADDF-D8BE53F98AAA}|PartSystem\\PartSystem.csproj|solutionrelative:partsystem\\dtos\\partquantitythreshdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+<<<<<<< HEAD
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "PartSystem\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:57:38.53Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "PartSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIABAAAAAAAAAAA1wJQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T02:35:01.226Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WarehouseController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\WarehouseController.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Controllers\\WarehouseController.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\WarehouseController.cs",
+              "RelativeToolTip": "PartSystem\\Controllers\\WarehouseController.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAYwPIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T03:50:16.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Warehouse\\ViewOrders.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Warehouse\\ViewOrders.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Warehouse\\ViewOrders.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Warehouse\\ViewOrders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T03:50:11.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartsOrdered.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\PartsOrdered.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Models\\PartsOrdered.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\PartsOrdered.cs",
+              "RelativeToolTip": "PartSystem\\Models\\PartsOrdered.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T03:40:44.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Admin\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Admin\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T03:32:04.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\ViewOrders.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Admin\\ViewOrders.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\ViewOrders.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Admin\\ViewOrders.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T02:47:54.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T02:48:17.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\Order.cs",
+              "RelativeToolTip": "PartSystem\\Models\\Order.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T22:23:51.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "PartSystem\\PaginatedList.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\PaginatedList.cs",
+              "RelativeToolTip": "PartSystem\\PaginatedList.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T02:41:48.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+=======
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+              "DocumentIndex": 10,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CartController.cs",
+              "RelativeToolTip": "PartSystem\\Controllers\\CartController.cs",
+<<<<<<< HEAD
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T02:03:47.393Z",
+=======
+              "ViewState": "AgIAADIAAAAAAAAAAAAowD4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:15:47.625Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "PartSystem\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:57:38.53Z",
+              "IsPinned": true,
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+<<<<<<< HEAD
+              "DocumentIndex": 12,
+=======
+              "DocumentIndex": 7,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CartItem.cs",
+              "RelativeDocumentMoniker": "PartSystem\\DTOs\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CartItem.cs",
+              "RelativeToolTip": "PartSystem\\DTOs\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:19:05.55Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PurchaseInfoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\PurchaseInfoDto.cs",
+              "RelativeDocumentMoniker": "PartSystem\\DTOs\\PurchaseInfoDto.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\PurchaseInfoDto.cs",
+              "RelativeToolTip": "PartSystem\\DTOs\\PurchaseInfoDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:49:08.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckoutDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CheckoutDto.cs",
+              "RelativeDocumentMoniker": "PartSystem\\DTOs\\CheckoutDto.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CheckoutDto.cs",
+              "RelativeToolTip": "PartSystem\\DTOs\\CheckoutDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:39:43.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Program.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Program.cs",
+              "RelativeToolTip": "PartSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:21:27.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthPurchase.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Services\\AuthPurchase.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Services\\AuthPurchase.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Services\\AuthPurchase.cs",
+              "RelativeToolTip": "PartSystem\\Services\\AuthPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:33:39.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+              "Title": "PurchaseParts.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\PurchaseParts.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Customer\\PurchaseParts.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\PurchaseParts.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Customer\\PurchaseParts.cshtml",
+<<<<<<< HEAD
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAIAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T19:12:26.14Z"
+=======
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T18:43:43.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\MyCart.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Customer\\MyCart.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\MyCart.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Customer\\MyCart.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T18:29:07.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewBrackets.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\ViewBrackets.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Admin\\ViewBrackets.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Admin\\ViewBrackets.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Admin\\ViewBrackets.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T20:34:36.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreditCardResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CreditCardResponseDto.cs",
+              "RelativeDocumentMoniker": "PartSystem\\DTOs\\CreditCardResponseDto.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\CreditCardResponseDto.cs",
+              "RelativeToolTip": "PartSystem\\DTOs\\CreditCardResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:19:57.697Z",
+              "EditorCaption": ""
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+<<<<<<< HEAD
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\Legacy\\Customer.cs",
+              "RelativeDocumentMoniker": "PartSystem\\Models\\Legacy\\Customer.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Models\\Legacy\\Customer.cs",
+              "RelativeToolTip": "PartSystem\\Models\\Legacy\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T22:46:00.518Z"
+=======
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T17:00:30.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RemoveCartItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\RemoveCartItem.cshtml",
+              "RelativeDocumentMoniker": "PartSystem\\Views\\Customer\\RemoveCartItem.cshtml",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\Views\\Customer\\RemoveCartItem.cshtml",
+              "RelativeToolTip": "PartSystem\\Views\\Customer\\RemoveCartItem.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T17:24:13.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PartQuantityThreshDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\PartQuantityThreshDto.cs",
+              "RelativeDocumentMoniker": "PartSystem\\DTOs\\PartQuantityThreshDto.cs",
+              "ToolTip": "C:\\Users\\Ryan\u0027s Collegesona\\source\\.NET Projects\\PartSystem\\PartSystem\\DTOs\\PartQuantityThreshDto.cs",
+              "RelativeToolTip": "PartSystem\\DTOs\\PartQuantityThreshDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T17:04:13.005Z"
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

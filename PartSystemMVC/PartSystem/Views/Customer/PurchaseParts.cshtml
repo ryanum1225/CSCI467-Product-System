@@ -1,0 +1,180 @@
+<<<<<<< HEAD
+﻿@model PartSystem.DTOs.PurchaseInfoDto
+=======
+﻿@model PartSystem.DTOs.CheckoutDto
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+
+@{
+    ViewData["Title"] = "Checkout";
+
+    decimal subtotalPrice = 0;
+    float totalWeight = 0;
+}
+
+<table class="table">
+    <tbody>
+        @foreach(var item in Model.CartItems)
+        {
+            var partTotalCost = item.Count * item.part.Price;
+
+            <tr>
+                <td>@item.part.Description</td>
+
+                <td>@item.Count</td>
+
+                <td>$@partTotalCost</td>
+            </tr>
+
+            subtotalPrice += partTotalCost;
+            totalWeight += item.part.Weight * item.Count;
+        }
+    </tbody>
+</table>
+
+@{
+    var totalPrice = subtotalPrice + Model.ShippingFee;
+}
+
+<div class="container">
+    <p>Subtotal: $@subtotalPrice</p>
+    <p>Shipping Fee: $@Model.ShippingFee</p>
+    <p>Total: $@totalPrice</p>
+</div>
+
+<<<<<<< HEAD
+
+<!-- Credit card form -->
+<section>
+    <div class="row">
+        <div class="col-md-8 mb-4">
+            <div class="card mb-4">
+                <div class="card-header py-3">
+                    <h5 class="mb-0">Biling details</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="HandleCheckout" method="Post">
+                        
+                        <!-- 2 column grid layout with text inputs for the first and last names -->
+                        <div class="row mb-4">
+                            <div class="col">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="FirstName" name="FirstName" class="form-control" />
+                                    <label class="form-label" for="FirstName">First name</label>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="LastName" name="LastName" class="form-control" />
+                                    <label class="form-label" for="LastName">Last name</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Text input -->
+                        <div data-mdb-input-init class="form-outline mb-4">
+                            <input type="text" id="ShipStreet" name="ShipStreet" class="form-control" />
+                            <label class="form-label" for="ShipStreet">Shipping Address</label>
+                        </div>
+
+                        <div data-mdb-input-init class="form-outline mb-4">
+                            <input type="text" id="City" name="City" class="form-control" />
+                            <label class="form-label" for="City">City</label>
+                        </div>
+
+                        <div data-mdb-input-init class="form-outline mb-4">
+                            <input type="text" id="State" name="State" class="form-control" />
+                            <label class="form-label" for="State">State</label>
+                        </div>
+
+                        <div data-mdb-input-init class="form-outline mb-4">
+                            <input type="text" id="PostCode" name="PostCode" class="form-control" />
+                            <label class="form-label" for="PostCode">Post Code</label>
+                        </div>
+
+                        <hr class="my-4" />
+
+                        <h5 class="mb-4">Payment</h5>
+
+                        <div class="row mb-4">
+                            <div class="col">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="CardName" name="CardName" class="form-control" />
+                                    <label class="form-label" for="CardName">Name on card</label>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="CreditCardNum" name="CreditCardNum" class="form-control" />
+                                    <label class="form-label" for="CreditCardNum">Credit card number</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-3">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="ExpMonth" name="ExpMonth" class="form-control" />
+                                    <label class="form-label" for="ExpMonth">Expiration Month</label>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div data-mdb-input-init class="form-outline">
+                                    <input type="text" id="ExpYear" name="ExpYear" class="form-control" />
+                                    <label class="form-label" for="ExpYear">Expiration Year</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <input type="hidden" id="Amount" name="Amount" value="@totalPrice" />
+                        <input type="hidden" id="TotalWeight" name="TotalWeight" value="@Model.TotalWeight" />
+                        
+                        @for (int i = 0; i < Model.CartItems.Count; i++)
+                            {
+                                <input type="hidden" asp-for="CartItems[i]" />
+                            }
+
+                        <div class="form-group">
+                            <input type="submit" value="Checkout" class="btn btn-primary" /> |
+                            <a asp-action="Index" class="btn btn-outline-primary">Return to Parts</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card mb-4">
+                <div class="card-header py-3">
+                    <h5 class="mb-0">Summary</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0 pb-0">
+                            Subtotal
+                            <span>$@subtotalPrice</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            Shipping Cost
+                            <span>$@Model.ShippingFee</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0 mb-3">
+                            <div>
+                                <strong>Total amount</strong>
+                            </div>
+                            <span><strong>$@totalPrice</strong></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Credit card form -->
+
+=======
+<div class="container">
+
+
+    <a asp-action="Index" class="btn btn-outline-primary">Return to Parts</a>
+</div>
+>>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382

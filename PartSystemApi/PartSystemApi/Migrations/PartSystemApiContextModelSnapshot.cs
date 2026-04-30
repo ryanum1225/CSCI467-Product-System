@@ -49,9 +49,55 @@ namespace PartSystemApi.Migrations
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
 
+                    b.Property<int>("Threshold")
+                        .HasColumnType("int");
+
+                    b.Property<int>("partNumber")
+                        .HasColumnType("int");
+
                     b.HasKey("PartNumber");
 
+                    b.HasIndex("partNumber");
+
                     b.ToTable("Inventory");
+                });
+
+            modelBuilder.Entity("PartSystemApi.Models.Part", b =>
+                {
+                    b.Property<int>("Number")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Number"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("PictureUrl")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<float>("Weight")
+                        .HasColumnType("real");
+
+                    b.HasKey("Number");
+
+                    b.ToTable("Part");
+                });
+
+            modelBuilder.Entity("PartSystemApi.Models.Inventory", b =>
+                {
+                    b.HasOne("PartSystemApi.Models.Part", "part")
+                        .WithMany()
+                        .HasForeignKey("partNumber")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("part");
                 });
 #pragma warning restore 612, 618
         }
