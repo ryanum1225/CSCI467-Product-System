@@ -356,7 +356,6 @@ namespace PartSystem.Controllers
 
 
         // Return a view that displays all orders.
-<<<<<<< HEAD
         public async Task<IActionResult> ViewOrders(string currentFilter, string orderStat, int? pageNumber)
         {
             if (orderStat != null)
@@ -386,32 +385,16 @@ namespace PartSystem.Controllers
         public async Task<IActionResult> OrderDetails(int? id)
         {
             if (id == null)
-=======
-        public async Task<IActionResult> ViewOrders()
-        {
-            return View(await _context.Orders.ToListAsync());
-        }
-
-        // View an order in detail.
-        public async Task<IActionResult> OrderDetails(int? orderNum)
-        {
-            if (orderNum == null)
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             {
                 return NotFound();
             }
 
-<<<<<<< HEAD
             var order = await _context.Orders.FirstOrDefaultAsync(e => e.Id == id);
-=======
-            var order = await _context.Orders.FirstOrDefaultAsync(e => e.Id == orderNum);
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             if (order == null)
             {
                 return NotFound();
             }
 
-<<<<<<< HEAD
             var parts = _context.PartsOrdered.Where(p => p.OrderId == id);
 
             order.PartList = parts.ToList();
@@ -420,8 +403,6 @@ namespace PartSystem.Controllers
                 item.part = await _leg.GetPartByNum(item.PartNum);
             }
 
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             return View(order);
         }
 

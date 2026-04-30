@@ -60,7 +60,7 @@ namespace PartSystem.Controllers
 
                 if (thresh == null)
                 {
-                    partAndQuan.Threshold = int.MaxValue;
+                    partAndQuan.Threshold = 0;
                 }
                 else
                 {
@@ -216,38 +216,122 @@ namespace PartSystem.Controllers
 
 
 
-<<<<<<< HEAD
+
         // Get view of all unfulfilled orders.
-        public async Task<IActionResult> ViewOrders()
+        public async Task<IActionResult> ViewOrders(int? pageNum)
         {
-            throw new NotImplementedException();
+            var orders = await _context.Orders.Where(o => o.OrderStatus == "Open").OrderByDescending(o => o.OrderDateTime).ToListAsync();
+
+            int pageSize = 10;
+            return View(await PaginatedList<Order>.CreateAsync(orders, pageNum ?? 1, pageSize));
         }
 
 
         // Get the Shipping Label.
-        public async Task<IActionResult> ShippingLabel()
+        public async Task<IActionResult> ShippingLabel(int? id)
         {
-            throw new NotImplementedException();
+            if (id == null)
+            {
+                return NotFound();
+            }
+
+            var order = await _context.Orders.FindAsync(id);
+            if (order == null)
+            {
+                return NotFound();
+            }
+
+            return View(order);
         }
 
         // Get the Invoice.
-        public async Task<IActionResult> Invoice()
+        public async Task<IActionResult> Invoice(int? id)
         {
-            throw new NotImplementedException();
+            if (id == null)
+            {
+                return NotFound();
+            }
+
+            var order = await _context.Orders.FindAsync(id);
+            if (order == null)
+            {
+                return NotFound();
+            }
+
+            var parts = _context.PartsOrdered.Where(p => p.OrderId == id);
+
+            order.PartList = parts.ToList();
+            foreach (var item in order.PartList)
+            {
+                item.part = await _leg.GetPartByNum(item.PartNum);
+            }
+
+            return View(order);
         }
 
         // Handle changing the status of an order.
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> ChangeOrderStatus(int id)
+        public async Task<IActionResult> ShipOrder(int id)
         {
-            throw new NotImplementedException();
+            bool invenHasParts = true;
+
+            var order = await _context.Orders.FindAsync(id);
+            if (order == null)
+            {
+                return NotFound();
+            }
+
+            var parts = _context.PartsOrdered.Where(p => p.OrderId == id);
+
+            // Load in part data into order.
+            order.PartList = parts.ToList();
+
+            // Check if inventory has enough parts to handle shipping the order.
+            foreach (var item in order.PartList)
+            {
+                var quantity = await _context.Inventory.FindAsync(item.PartNum);
+
+                if (quantity.Num < item.Quan )
+                {
+                    invenHasParts = false;
+                    break;
+                }
+            }
+
+            if (invenHasParts)
+            {
+                List<Quantity> invenUpList = new List<Quantity>();
+
+                foreach (var item in order.PartList)
+                {
+                    var inven = await _context.Inventory.FindAsync(item.PartNum);
+                    inven.Num -= item.Quan;
+
+                    invenUpList.Add(inven);
+                }
+
+                _context.UpdateRange(invenUpList);
+
+                order.OrderStatus = "Fulfilled";
+                _context.Orders.Update(order);
+
+                await _context.SaveChangesAsync();
+
+                return RedirectToAction("ViewOrders");
+            }
+
+            else
+            {
+                return RedirectToAction("FailedShip");
+            }
         }
 
-=======
+        // Return error page if model cannot ship order due to low inventory.
+        public IActionResult FailedShip()
+        {
+            return View();
+        }
 
 
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
         private bool QuantityExists(int partNum)
         {
             return _context.Inventory.Any(e => e.PartNum == partNum);

@@ -29,7 +29,6 @@ namespace PartSystem
             var items = source.Skip((pageIndex - 1) * pageSize).Take(pageSize).ToList();
             return new PaginatedList<T>(items, count, pageIndex, pageSize);
         }
-<<<<<<< HEAD
 
         public static async Task<PaginatedList<T>> CreateAsync(IQueryable<T> source, int pageIndex, int pageSize)
         {
@@ -37,7 +36,5 @@ namespace PartSystem
             var items = source.Skip((pageIndex - 1) * pageSize).Take(pageSize).ToList();
             return new PaginatedList<T>(items, count, pageIndex, pageSize);
         }
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
     }
 }

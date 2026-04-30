@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 ﻿@model PartSystem.DTOs.PurchaseInfoDto
-=======
-﻿@model PartSystem.DTOs.CheckoutDto
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 
 @{
     ViewData["Title"] = "Checkout";
@@ -41,7 +37,6 @@
     <p>Total: $@totalPrice</p>
 </div>
 
-<<<<<<< HEAD
 
 <!-- Credit card form -->
 <section>
@@ -68,6 +63,12 @@
                                     <label class="form-label" for="LastName">Last name</label>
                                 </div>
                             </div>
+                        </div>
+
+                        <!-- Email input -->
+                        <div data-mdb-input-init class="form-outline mb-4">
+                            <input type="email" id="Email" name="Email" class="form-control" />
+                            <label class="form-label" for="Email">Email</label>
                         </div>
 
                         <!-- Text input -->
@@ -171,10 +172,3 @@
 </section>
 <!-- Credit card form -->
 
-=======
-<div class="container">
-
-
-    <a asp-action="Index" class="btn btn-outline-primary">Return to Parts</a>
-</div>
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382

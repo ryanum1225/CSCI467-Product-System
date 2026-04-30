@@ -21,11 +21,7 @@ namespace PartSystem.Services
                 vendor = purchaseInfo.VendorId,
                 trans = purchaseInfo.TransactionId,
                 cc = purchaseInfo.CreditCardNum.ToString(),
-<<<<<<< HEAD
                 name = purchaseInfo.CardName,
-=======
-                name = purchaseInfo.Name,
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                 exp = purchaseInfo.ExpMonth.ToString() + "/" + purchaseInfo.ExpYear.ToString(),
                 amount = purchaseInfo.Amount.ToString()
             }),Encoding.UTF8,
@@ -34,7 +30,6 @@ namespace PartSystem.Services
             using HttpResponseMessage response = await httpClient.PostAsync("", jsonContent);
             var jsonResponse = await response.Content.ReadFromJsonAsync<CreditCardResponseDto>();
 
-<<<<<<< HEAD
             errors = jsonResponse.Errors;
             return jsonResponse.Authorization;
 
@@ -48,18 +43,6 @@ namespace PartSystem.Services
             //{
             //    return jsonResponse.Authorization;
             //}
-=======
-            if (jsonResponse.Errors.Length > 0)
-            {
-                errors = jsonResponse.Errors;
-                return 0;
-            }
-
-            else
-            {
-                return jsonResponse.Authorization;
-            }
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
         }
 
         // Randomly generates a Transaction ID for this transaction.

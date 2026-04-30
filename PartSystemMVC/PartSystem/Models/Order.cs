@@ -19,11 +19,7 @@ namespace PartSystem.Models
 
         public float TotalWeight { get; set; }
         public decimal TotalCost { get; set; }
-<<<<<<< HEAD
-=======
-
-        public int CustomerId { get; set; }
-        public Customer customer { get; init; }
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
+        public string CustomerName { get; set; }
+        public string CustomerEmail { get; set; }
     }
 }

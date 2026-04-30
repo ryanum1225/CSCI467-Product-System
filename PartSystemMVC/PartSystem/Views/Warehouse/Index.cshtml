@@ -10,10 +10,14 @@
 
 <div class="container">
     <div class="row">
-        <div class="col-sm">
             <div class="col-sm">
                 <a class="btn btn-primary" asp-controller="Warehouse" asp-action="GetInventory">View Inventory</a>
+                <p>Leads to the inventory area, where Warehouse Workers can handle new shipments and manually change the inventory</p>
             </div>
-        </div>
+
+            <div class="col-sm">
+                <a class="btn btn-primary" asp-controller="Warehouse" asp-action="ViewOrders">View Orders</a>
+                <p>Leads to the order area, where Warehouse Workers can handle the shipping of orders</p>
+            </div>
     </div>
 </div>

@@ -13,9 +13,7 @@
 <table class="table">
     <thead>
         <tr>
-            <th>
-                Minimum Weight
-            </th>
+            <th>Minimum Weight</th>
             <th>Maximum Weight</th>
             <th>Additional Fee</th>
         </tr>
@@ -40,8 +38,8 @@
                 }
 
                 <td>
-                    <a class="btn" asp-action="EditBracket" asp-route-id="@item.Id">Edit</a>
-                    <a class="btn btn-danger" asp-action="DeleteBracket" asp-route-id="@item.Id">Delete</a>
+                    <a class="btn" asp-action="ShippingLabel" asp-route-id="@item.Id">Edit</a>
+                    <a class="btn" asp-action="Invoice" asp-route-id="@item.Id">Delete</a>
                 </td>
             </tr>
         }

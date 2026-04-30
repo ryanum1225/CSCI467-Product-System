@@ -37,36 +37,6 @@ namespace PartSystem.Migrations
                     b.ToTable("Brackets");
                 });
 
-<<<<<<< HEAD
-=======
-            modelBuilder.Entity("PartSystem.Models.Legacy.Customer", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("City")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("Contact")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("Street")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Customer");
-                });
-
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             modelBuilder.Entity("PartSystem.Models.Legacy.Part", b =>
                 {
                     b.Property<int>("Number")
@@ -101,16 +71,6 @@ namespace PartSystem.Migrations
                     b.Property<int>("AuthNum")
                         .HasColumnType("INTEGER");
 
-<<<<<<< HEAD
-=======
-                    b.Property<string>("City")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<int>("CustomerId")
-                        .HasColumnType("INTEGER");
-
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                     b.Property<DateTime>("OrderDateTime")
                         .HasColumnType("TEXT");
 
@@ -118,18 +78,7 @@ namespace PartSystem.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-<<<<<<< HEAD
                     b.Property<string>("ShippingAddr")
-=======
-                    b.Property<int>("PostCode")
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("ShipStreet")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("State")
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                         .IsRequired()
                         .HasColumnType("TEXT");
 
@@ -141,45 +90,29 @@ namespace PartSystem.Migrations
 
                     b.HasKey("Id");
 
-<<<<<<< HEAD
-=======
-                    b.HasIndex("CustomerId");
-
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                     b.ToTable("Orders");
                 });
 
             modelBuilder.Entity("PartSystem.Models.PartsOrdered", b =>
                 {
-<<<<<<< HEAD
                     b.Property<int>("OrderAuthNum")
-=======
-                    b.Property<int>("OrderId")
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                         .HasColumnType("INTEGER");
 
                     b.Property<int>("PartNum")
                         .HasColumnType("INTEGER");
 
-<<<<<<< HEAD
                     b.Property<int?>("OrderId")
                         .HasColumnType("INTEGER");
 
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                     b.Property<int>("Quan")
                         .HasColumnType("INTEGER");
 
                     b.Property<int>("partNumber")
                         .HasColumnType("INTEGER");
 
-<<<<<<< HEAD
                     b.HasKey("OrderAuthNum", "PartNum");
 
                     b.HasIndex("OrderId");
-=======
-                    b.HasKey("OrderId", "PartNum");
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 
                     b.HasIndex("partNumber");
 
@@ -224,31 +157,11 @@ namespace PartSystem.Migrations
                     b.ToTable("Inventory");
                 });
 
-<<<<<<< HEAD
-=======
-            modelBuilder.Entity("PartSystem.Models.Order", b =>
-                {
-                    b.HasOne("PartSystem.Models.Legacy.Customer", "customer")
-                        .WithMany()
-                        .HasForeignKey("CustomerId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("customer");
-                });
-
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             modelBuilder.Entity("PartSystem.Models.PartsOrdered", b =>
                 {
                     b.HasOne("PartSystem.Models.Order", null)
                         .WithMany("PartList")
-<<<<<<< HEAD
                         .HasForeignKey("OrderId");
-=======
-                        .HasForeignKey("OrderId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 
                     b.HasOne("PartSystem.Models.Legacy.Part", "part")
                         .WithMany()

@@ -1,8 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-<<<<<<< HEAD
 using Microsoft.AspNetCore.Mvc.Rendering;
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Internal;
 using PartSystem.Data;
@@ -19,7 +16,6 @@ namespace PartSystem.Controllers
         private AccessLeg _leg;
         private AuthPurchase _auth;
 
-<<<<<<< HEAD
         public List<State> stateList = new List<State>()
         {
             new State() {Abbr = "AL", StateName = "Alabama"},
@@ -74,8 +70,6 @@ namespace PartSystem.Controllers
             new State() {Abbr = "WY", StateName = "Wyoming"}
         }; 
 
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
         public CustomerController(PartsDbContext context, AccessLeg Leg, AuthPurchase auth)
         {
             _context = context;
@@ -174,10 +168,7 @@ namespace PartSystem.Controllers
         public async Task<IActionResult> PurchaseParts()
         {
             CheckoutDto checkoutDto = new CheckoutDto();
-<<<<<<< HEAD
             PurchaseInfoDto purchaseInfoDto = new PurchaseInfoDto();
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 
             var cart = HttpContext.Session.GetObjectFromJson<List<CartItem>>("Cart") ?? new List<CartItem>();
 
@@ -185,15 +176,12 @@ namespace PartSystem.Controllers
             float totalWeight = 0;
             foreach ( var cartItem in cart)
             {
-                totalWeight += cartItem.part.Weight;
+                totalWeight += cartItem.part.Weight * cartItem.Count;
             }
 
             checkoutDto.CartItems = cart;
-<<<<<<< HEAD
             purchaseInfoDto.CartItems = cart;
             purchaseInfoDto.TotalWeight = totalWeight;
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
 
             // Get all shipping brackets.
             var bracks = await _context.Brackets.ToListAsync();
@@ -204,21 +192,17 @@ namespace PartSystem.Controllers
                 if (brak.MinWeight <= totalWeight && brak.MaxWeight > totalWeight)
                 {
                     checkoutDto.ShippingFee = brak.Fee;
-<<<<<<< HEAD
                     purchaseInfoDto.ShippingFee = brak.Fee;
-=======
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
                 }
             }
 
             // Set bracket to the highest max bracket if order falls outside all bracks.
-<<<<<<< HEAD
             if (checkoutDto.ShippingFee == -1 && bracks.Count > 0)
             {
                 checkoutDto.ShippingFee = bracks.Last().Fee * 2;
                 purchaseInfoDto.ShippingFee = bracks.Last().Fee * 2;
             }
-            else
+            else if (checkoutDto.ShippingFee == -1 && bracks.Count == 0)
             {
                 checkoutDto.ShippingFee = 0;
                 purchaseInfoDto.ShippingFee = 0;
@@ -227,16 +211,6 @@ namespace PartSystem.Controllers
             ViewData["StateList"] = new SelectList(stateList, "Abbr", "StateName");
 
             return View(purchaseInfoDto);
-=======
-            if (checkoutDto.ShippingFee == -1)
-            {
-                checkoutDto.ShippingFee = bracks.Last().Fee * 2;
-            }
-
-            
-
-            return View(checkoutDto);
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
         }
 
 
@@ -250,7 +224,6 @@ namespace PartSystem.Controllers
 
             if (authNum != -1)
             {
-<<<<<<< HEAD
                 Order order = new Order();
                 List<PartsOrdered> partsOrdered = new List<PartsOrdered>();
                 var cart = HttpContext.Session.GetObjectFromJson<List<CartItem>>("Cart") ?? new List<CartItem>();
@@ -275,7 +248,8 @@ namespace PartSystem.Controllers
                 order.OrderStatus = "Open";
                 order.TotalWeight = purchaseInfoDto.TotalWeight;
                 order.TotalCost = purchaseInfoDto.Amount;
-                //order.PartList = partsOrdered;
+                order.CustomerName = purchaseInfoDto.FirstName + " " + purchaseInfoDto.LastName;
+                order.CustomerEmail = purchaseInfoDto.Email;
 
 
                 _context.Orders.Add(order);
@@ -287,14 +261,10 @@ namespace PartSystem.Controllers
                 HttpContext.Session.SetObjectAsJson("Cart", cart);
 
                 return RedirectToAction("SuccessfulPurchase");
-=======
-
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
             }
 
             else
             {
-<<<<<<< HEAD
                 return RedirectToAction("FailedPurchase");
             }
 
@@ -310,12 +280,6 @@ namespace PartSystem.Controllers
         public IActionResult FailedPurchase()
         {
             return View();
-=======
-
-            }
-
-            throw new NotImplementedException();
->>>>>>> 967b1f6587cb3407fa7b9a51e045643e22c4f382
         }
 
     }
